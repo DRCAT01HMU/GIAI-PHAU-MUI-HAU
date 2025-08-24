@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải Phẫu Lâm Sàng Vùng Mũi - Hầu (Phiên bản sáng tạo)</title>
+    <style>
+        :root {
+            --color-primary: #172554; /* Navy Blue */
+            --color-secondary: #3b82f6; /* Bright Blue */
+            --color-accent: #f59e0b; /* Amber/Gold */
+            --color-background: #f8fafc; /* Light Gray */
+            --color-text: #334155; /* Slate Gray */
+            --color-card-bg: #ffffff;
+        }
+
+        /* General Body and Font Styles */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            background-color: var(--color-background);
+            color: var(--color-text);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        /* Layout Container */
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            padding: 0 1rem;
+            margin: 0 auto;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 { font-weight: 700; color: var(--color-primary); }
+        h1 { font-size: 2.75rem; text-shadow: 1px 1px 3px rgba(0,0,0,0.1); }
+        h2 { font-size: 2.25rem; margin-bottom: 2rem; text-align: center; border-bottom: 3px solid var(--color-accent); padding-bottom: 0.5rem; display: inline-block; }
+        h3 { font-size: 1.5rem; margin-bottom: 1rem; display: flex; align-items: center; }
+        h4 { font-size: 1.1rem; color: var(--color-secondary); margin-top: 1.25rem; margin-bottom: 0.5rem; }
+        p { margin-bottom: 1rem; }
+        strong { color: var(--color-accent); font-weight: 600; }
+        ul { padding-left: 1.25rem; margin-bottom: 1rem; }
+        li { margin-bottom: 0.5rem; }
+
+        /* Header & Footer */
+        .header { background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white; padding: 3rem 1rem; text-align: center; }
+        .footer { background-color: var(--color-primary); color: #cbd5e1; margin-top: 4rem; padding: 2rem; text-align: center; font-size: 0.875rem; }
+
+        /* Card & Box Styles */
+        .section { margin-bottom: 4rem; text-align: center; }
+        .card {
+            background-color: var(--color-card-bg);
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Grid Layout */
+        .grid { display: grid; gap: 2rem; }
+        @media (min-width: 768px) {
+            .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (min-width: 1024px) {
+            .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        }
+
+        /* Icons */
+        .icon {
+            font-size: 2rem;
+            margin-right: 1rem;
+            color: var(--color-accent);
+        }
+
+        /* Clinical Pearls Section */
+        .pearl-card {
+            background: linear-gradient(135deg, #fffbeb, #fefce8);
+            border-left: 5px solid var(--color-accent);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+        }
+        .pearl-card h3 { color: #b45309; }
+
+        /* Case Study Box */
+        .case-study {
+            background-color: #eef2ff;
+            border: 1px solid #c7d2fe;
+            border-radius: 1rem;
+            padding: 2rem;
+        }
+        .case-study .prompt {
+            background-color: #dbeafe;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            border-left: 4px solid var(--color-secondary);
+            font-style: italic;
+        }
+        .case-study .analysis {
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Giải Phẫu Lâm Sàng Vùng Mũi - Hầu</h1>
+            <p style="font-size: 1.25rem; color: #dbeafe; max-width: 700px; margin: 1rem auto 0;">Một tài liệu trực quan, chuyên sâu, kết hợp kiến thức nền tảng và ứng dụng thực tiễn.</p>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 3rem;">
+        
+        <section class="section">
+            <h2>Phần I: Mũi & Các Xoang Cạnh Mũi</h2>
+            <div class="grid grid-cols-2">
+                <div class="card">
+                    <h3><span class="icon">🔬</span>Phức Hợp Lỗ Ngách (OMC)</h3>
+                    <h4>Ý nghĩa lâm sàng:</h4>
+                    <p>OMC là "nút cổ chai" giải phẫu, đường dẫn lưu chung cho nhóm xoang trước (trán, sàng trước, hàm trên). Tắc nghẽn tại đây là nguyên nhân cốt lõi gây <strong>viêm xoang</strong>. Đánh giá OMC qua nội soi là bước chẩn đoán then chốt.</p>
+                    <h4>Bệnh lý liên quan:</h4>
+                    <ul>
+                        <li>Viêm xoang cấp và mạn tính</li>
+                        <li>Polyp mũi, nấm xoang</li>
+                    </ul>
+                    <h4>Chẩn đoán:</h4>
+                    <p>Dựa vào nội soi mũi (thấy mủ/polyp ở ngách giữa) và <strong>CT scan xoang</strong> để đánh giá chi tiết cấu trúc giải phẫu.</p>
+                </div>
+                <div class="card">
+                    <h3><span class="icon">🩸</span>Điểm Mạch Kiesselbach</h3>
+                    <h4>Ý nghĩa lâm sàng:</h4>
+                    <p>Đây là vị trí gây <strong>chảy máu cam trước</strong> phổ biến nhất (>90%). Mạng lưới mao mạch ở đây rất nông và dễ tổn thương do không khí khô, chấn thương, hoặc thói quen ngoáy mũi.</p>
+                    <h4>Bệnh lý liên quan:</h4>
+                    <ul>
+                        <li>Chảy máu cam (Epistaxis)</li>
+                        <li>Viêm mũi dị ứng, viêm mũi teo</li>
+                    </ul>
+                    <h4>Chẩn đoán:</h4>
+                    <p>Dùng đèn soi và banh mũi có thể quan sát trực tiếp điểm chảy máu ở phần trước dưới vách ngăn.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Phần II: Hầu & Các Cấu Trúc Liên Quan</h2>
+            <div class="grid grid-cols-2">
+                <div class="card">
+                    <h3><span class="icon">🍔</span>Cơ Chế Nuốt</h3>
+                    <h4>Ý nghĩa lâm sàng:</h4>
+                    <p>Rối loạn nuốt (dysphagia) là một vấn đề nghiêm trọng, có thể dẫn đến <strong>viêm phổi hít và suy dinh dưỡng</strong>. Hiểu rõ cơ chế này giúp chẩn đoán nguyên nhân do thần kinh (đột quỵ), yếu cơ, hay tắc nghẽn cơ học (khối u).</p>
+                    <h4>Bệnh lý liên quan:</h4>
+                    <ul>
+                        <li>Đột quỵ não, bệnh Parkinson, ALS</li>
+                        <li>Ung thư vùng đầu cổ, túi thừa Zenker</li>
+                    </ul>
+                    <h4>Chẩn đoán:</h4>
+                    <p>Đánh giá qua khám lâm sàng, <strong>nội soi chức năng nuốt (FEES)</strong>, hoặc <strong>X-quang cản quang quá trình nuốt (VFSS)</strong>.</p>
+                </div>
+                <div class="card">
+                    <h3><span class="icon">🧠</span>Chi Phối Thần Kinh Hầu</h3>
+                    <h4>Ý nghĩa lâm sàng:</h4>
+                    <p>Khám phản xạ hầu và quan sát sự di chuyển của khẩu cái mềm ("say AAH") giúp đánh giá nhanh chức năng của <strong>thần kinh IX và X</strong>. Liệt TK X gây <strong>lệch lưỡi gà về bên lành</strong>. Liệt TK IX gây mất cảm giác 1/3 sau lưỡi.</p>
+                    <h4>Bệnh lý liên quan:</h4>
+                    <ul>
+                        <li>Tổn thương thân não (đột quỵ, khối u)</li>
+                        <li>U nền sọ, chấn thương vùng cổ</li>
+                    </ul>
+                    <h4>Chẩn đoán:</h4>
+                    <p>Dựa vào các dấu hiệu khàn tiếng, giọng mũi, khó nuốt, lệch lưỡi gà và khám kỹ 12 đôi dây thần kinh sọ.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Điểm Nhấn Lâm Sàng</h2>
+            <div class="grid grid-cols-3">
+                <div class="pearl-card">
+                    <h3>3 Dấu Hiệu Vàng của Áp xe quanh Amidan</h3>
+                    <p>Đau họng một bên dữ dội, <strong>cứng khít hàm</strong> (trismus), và giọng nói "ngậm hột thị".</p>
+                </div>
+                <div class="pearl-card">
+                    <h3>Quy Tắc Ngoại Lệ Thần Kinh</h3>
+                    <p>Hầu hết cơ hầu và khẩu cái do <strong>TK X</strong> chi phối, NGOẠI TRỪ cơ trâm-hầu (<strong>TK IX</strong>) và cơ căng màn khẩu (<strong>TK V3</strong>).</p>
+                </div>
+                <div class="pearl-card">
+                    <h3>Nguy Hiểm Khoang Cổ Sâu</h3>
+                    <p>Nhiễm trùng từ hầu có thể lan vào khoang sau hầu, gây <strong>viêm trung thất</strong>, một biến chứng có tỷ lệ tử vong cao.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Tình Huống Lâm Sàng & Hướng Tiếp Cận</h2>
+            <div class="case-study">
+                <div class="prompt">
+                    <h3>Tình Huống</h3>
+                    <p>Bệnh nhân nam, 25 tuổi, đến khám vì sốt cao 39°C, đau họng dữ dội bên trái đến mức không nuốt được nước bọt, và khó mở miệng. Giọng nói có vẻ "ngậm hột thị".</p>
+                </div>
+                <div class="analysis">
+                    <h3>Phân Tích & Hướng Tiếp Cận</h3>
+                    <h4>Chẩn đoán phân biệt hàng đầu:</h4>
+                    <ol>
+                        <li><strong>Áp xe quanh amidan (PTA):</strong> Khả năng cao nhất do có đủ bộ ba triệu chứng kinh điển.</li>
+                        <li><strong>Viêm tấy quanh amidan:</strong> Giai đoạn sớm hơn của PTA, chưa hình thành mủ.</li>
+                        <li><strong>Áp xe khoang bên hầu:</strong> Cần loại trừ, thường có thêm sưng nề rõ rệt vùng góc hàm.</li>
+                    </ol>
+                    <h4>Lý giải sinh lý bệnh:</h4>
+                    <p>Ổ nhiễm trùng từ amidan đã lan ra khoang ảo xung quanh, tạo thành ổ mủ. Ổ mủ này kích thích cơ chân bướm trong gây cứng khít hàm và choán chỗ vùng họng miệng, làm thay đổi giọng nói.</p>
+                    <h4>Các bước tiếp theo:</h4>
+                    <ul>
+                        <li><strong>Khám họng:</strong> Quan sát amidan sưng phồng, đẩy lệch lưỡi gà.</li>
+                        <li><strong>Chọc hút hoặc rạch dẫn lưu ổ áp xe:</strong> Vừa chẩn đoán xác định vừa điều trị.</li>
+                        <li><strong>Kháng sinh tĩnh mạch.</strong></li>
+                        <li><strong>CT scan vùng cổ có cản quang</strong> nếu nghi ngờ biến chứng lan rộng.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p style="font-weight: 600;">Dữ liệu được biên soạn bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội.</p>
+        <p style="color: #a5b4fc;">&copy; 2025. Tài liệu chỉ mang tính chất tham khảo và giáo dục.</p>
+    </footer>
+
+</body>
+</html>
